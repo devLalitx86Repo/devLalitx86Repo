@@ -11,6 +11,7 @@ Mostly Python at work, C++ for problem solving. Day to day that means Kubernetes
 **Projects here**
 
 - [Google-File_System](https://github.com/devLalitx86Repo/Google-File_System): a distributed file system based on the GFS paper, built in a team of four (Python, Flask, Docker). Master server, chunk servers, heartbeats, re-replication after a chunk server fails.
+- [torentio](https://github.com/devLalitx86Repo/torentio): peer-to-peer file sharing in C++. Multithreaded downloads from several peers, SHA-1-checked pieces, and recovery when a peer dies or sends corrupt data. Started as a course project, finished later.
 - [call.md](https://github.com/video-db/call.md) (contributor): VideoDB's open-source meeting agent. I worked on its release automation, desktop packaging and tests.
 - [ask_csv](https://github.com/devLalitx86Repo/ask_csv): a question-answering agent over CSV files.
 📫 [LinkedIn](https://linkedin.com/in/lalit-gupta-3340ba19a/)
