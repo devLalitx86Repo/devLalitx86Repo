@@ -6,7 +6,7 @@ Backend engineer working on **live video and GPU inference infrastructure**. I b
 - **Before:** Data engineer at Blend 360 (Python, Snowflake, AWS).
 - **Education:** M.Tech in Computer Science, IIIT Hyderabad.
 
-**Work with:** Python · C++ · Kubernetes · Docker · AWS · Azure · PostgreSQL · DynamoDB · SQS · FFmpeg · OpenTelemetry
+Mostly Python at work, C++ for problem solving. Day to day that means Kubernetes, Docker, AWS, Azure, PostgreSQL, DynamoDB, SQS and a lot of FFmpeg.
 
 **Projects here**
 
