@@ -13,6 +13,4 @@ Mostly Python at work, C++ for problem solving. Day to day that means Kubernetes
 - [Google-File_System](https://github.com/devLalitx86Repo/Google-File_System): a distributed file system based on the GFS paper, built in a team of four (Python, Flask, Docker). Master server, chunk servers, heartbeats, re-replication after a chunk server fails.
 - [call.md](https://github.com/video-db/call.md) (contributor): VideoDB's open-source meeting agent. I worked on its release automation, desktop packaging and tests.
 - [ask_csv](https://github.com/devLalitx86Repo/ask_csv): a question-answering agent over CSV files.
-- [neetcode-submissions](https://github.com/devLalitx86Repo/neetcode-submissions): my data structures and algorithms practice in C++.
-
 📫 [LinkedIn](https://linkedin.com/in/lalit-gupta-3340ba19a/)
